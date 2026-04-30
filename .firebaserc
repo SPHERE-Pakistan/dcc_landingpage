@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "survey-app-admin-caee9"
+  },
+  "targets": {
+    "survey-app-admin-caee9": {
+      "hosting": {
+        "dcc": [
+          "datacommandcenter"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
