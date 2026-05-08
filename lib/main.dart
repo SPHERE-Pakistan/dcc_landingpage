@@ -1,15 +1,11 @@
-import 'package:firebase_core/firebase_core.dart';
+import 'package:data_command_center/bindings/controller_binding.dart';
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'firebase_options.dart';
 import 'home_page.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-
-  await Firebase.initializeApp(
-    options: DefaultFirebaseOptions.currentPlatform,
-  );
   runApp(const DCCApp());
 }
 
@@ -18,7 +14,9 @@ class DCCApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
+    return GetMaterialApp(
+      initialBinding: ControllerBinding(),
+
       title: 'Data Command Center',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
